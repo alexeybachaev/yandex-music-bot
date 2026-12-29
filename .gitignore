@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Downloaded audio
+audio/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local development tests
+src/yandex-test.js
+src/yandex-download-test.js
+src/yandex-stream-test.js
